@@ -1,0 +1,13 @@
+.icon{
+    border: 1px white solid;
+    padding: 10px;
+    border-radius: 50%;
+    margin-inline: 5px;
+    color: white;
+}
+.containerbg{
+    background-color: #2C3E50;
+}
+.footer{
+    background-color: #19232D;
+}

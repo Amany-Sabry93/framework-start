@@ -1,0 +1,12 @@
+.rowbg{
+    background-color: #1ABC9C;
+    min-height: 80vh;
+}
+.imgw{
+    width: 19%;
+    margin-block: 35px;
+}
+.line{
+    height: 4px;
+    width: 80px;
+}

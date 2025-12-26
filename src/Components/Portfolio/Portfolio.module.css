@@ -1,0 +1,30 @@
+.line{
+        background-color: rgb(44, 62, 80);
+        height: 4px;
+        width: 80px;
+}
+.layer{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #1abc9ce6;
+    transition: .6s opacity;
+    cursor: pointer;
+    opacity: 0;
+}
+.layer:hover   {
+    opacity: 1;
+}
+.overlay{
+    background-color: rgba(13, 110, 253,.25);
+    z-index: 999;
+}
+.box{
+    width: 50%;
+    border-radius: 10px;
+    
+    
+    
+}
